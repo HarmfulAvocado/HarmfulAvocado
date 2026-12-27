@@ -37,12 +37,4 @@ const HarmfulAvocado = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HarmfulAvocado&theme=dark&animation=fade&utcOffset=0" alt="Productive time" />
 </div>
 
-<h2 align="center">My Favorite Song</h2>
-
-<div align="center">
-  <a href="https://open.spotify.com/track/3LpqkEohbTnJ1bvSYNqB3T">
-    <img src="assets/spotify-card.png" alt="Family Business - Kanye West on Spotify" width="200" style="border-radius: 15px;" />
-  </a>
-</div>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:102a1a,100:52d273&height=100&section=footer" />
